@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+    <script src="script.js" defer></script>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
@@ -29,50 +30,45 @@
     <h2>Contact Me</h2>
     <p>All fields are required.</p>
 
-    <form id="contact-form">
-        <fieldset>
-            <legend>Your message</legend>
+    <form id="contact-form" novalidate>
+    <fieldset>
+        <legend>Your message</legend>
 
-            <p>
-                <label for="name">Name</label><br>
-                <input type="text" id="name" name="name"
-                       autocomplete="name" required>
-            </p>
+        <p>
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" autocomplete="name"
+                   required aria-describedby="name-error"
+                   data-required-message="Enter your name.">
+            <br><span id="name-error"></span>
+        </p>
 
-            <p>
-                <label for="email">Email</label><br>
-                <input type="email" id="email" name="email"
-                       autocomplete="email" required>
-            </p>
+        <p>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" autocomplete="email"
+                   required aria-describedby="email-error"
+                   data-required-message="Enter your email address.">
+            <br><span id="email-error"></span>
+        </p>
 
-            <p>
-                <label for="message">Message</label><br>
-                <textarea id="message" name="message"
-                          rows="5" required></textarea>
-            </p>
+        <p>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" rows="5"
+                      required aria-describedby="message-error"
+                      data-required-message="Enter a message."></textarea>
+            <br><span id="message-error"></span>
+        </p>
 
-            <button type="submit">Check message</button>
-        </fieldset>
+        <button type="submit">Check message</button>
+        <p id="form-status" role="status"></p>
+    </fieldset>
+</form>
+
     </form>
 </section>
 </main>
 <footer><p>&copy; 2026 My IT Portfolio</p></footer>
     <script>
-const form = document.getElementById("contact-form");
 
-const status = document.createElement("p");
-status.setAttribute("role", "status");
-form.appendChild(status);
-
-form.addEventListener("submit", function (event) {
-    event.preventDefault();
-    status.textContent =
-        "Your entries are valid. This practice form does not send messages.";
-});
-
-form.addEventListener("input", function () {
-    status.textContent = "";
-});
 </script>
 </body>
 </html>
