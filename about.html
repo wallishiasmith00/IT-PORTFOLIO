@@ -7,14 +7,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
-    <script src="script.js" defer></script>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
 <div class="header-inner">
-    <h1>My IT Portfolio</h1>
+    <h1>Wallishia Smith | IT Portfolio</h1>
     <nav aria-label="Main navigation"><ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="projects.html">Projects/Work</a></li>
@@ -22,53 +22,49 @@
     </ul></nav>
 </div>
 </header>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
     <section id="intro"><h2>About Me</h2><p>I'm an Information Technology student working toward building my knowledge and experience.</p></section>
     <section><h2>My Story</h2><p>I’m studying Information Technology and building my skills through class projects. Working on this portfolio gave me practice with HTML, CSS, and JavaScript. I’d like to keep learning more about troubleshooting and technical support.</p></section>
     <section><h2>Skills I'm Learning</h2><ul class="skills-list"><li>HTML</li><li>Computer troubleshooting</li><li>Technical support</li><li>Problem solving</li></ul></section>
    <section id="contact">
     <h2>Contact Me</h2>
-    <p>All fields are required.</p>
+    <p>Try the form below to see how it checks your message. All fields are required.</p>
 
-    <form id="contact-form" novalidate>
+    <form id="contact-form">
     <fieldset>
         <legend>Your message</legend>
 
         <p>
-            <label for="name">Name</label><br>
+            <label for="name">Name</label>
             <input type="text" id="name" name="name" autocomplete="name"
                    required aria-describedby="name-error"
                    data-required-message="Enter your name.">
-            <br><span id="name-error"></span>
+            <span class="field-error" id="name-error"></span>
         </p>
 
         <p>
-            <label for="email">Email</label><br>
+            <label for="email">Email</label>
             <input type="email" id="email" name="email" autocomplete="email"
                    required aria-describedby="email-error"
                    data-required-message="Enter your email address.">
-            <br><span id="email-error"></span>
+            <span class="field-error" id="email-error"></span>
         </p>
 
         <p>
-            <label for="message">Message</label><br>
+            <label for="message">Message</label>
             <textarea id="message" name="message" rows="5"
                       required aria-describedby="message-error"
                       data-required-message="Enter a message."></textarea>
-            <br><span id="message-error"></span>
+            <span class="field-error" id="message-error"></span>
         </p>
 
-        <button type="submit">Check message</button>
+        <button type="submit" disabled>Check message</button>
+        <noscript><p>Enable JavaScript to try the practice form.</p></noscript>
         <p id="form-status" role="status"></p>
     </fieldset>
 </form>
-
-    </form>
 </section>
 </main>
 <footer><p>&copy; 2026 My IT Portfolio</p></footer>
-    <script>
-
-</script>
 </body>
 </html>

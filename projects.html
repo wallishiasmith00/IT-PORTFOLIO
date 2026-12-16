@@ -7,14 +7,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
-     <script src="script.js" defer></script>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
 <div class="header-inner">
-    <h1>My IT Portfolio</h1>
+    <h1>Wallishia Smith | IT Portfolio</h1>
     <nav aria-label="Main navigation"><ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="projects.html" aria-current="page">Projects/Work</a></li>
@@ -22,8 +22,8 @@
     </ul></nav>
 </div>
 </header>
-<main id="main-content">
-    <section><h2>Projects and Work</h2><p>Here are a few projects I worked on while building my web development skills..</p>
+<main id="main-content" tabindex="-1">
+    <section><h2>Projects and Work</h2><p>Here are a few projects I worked on while building my web development skills.</p>
         <div class="project-grid">
        <article class="project-card">
     <h3>IT Portfolio</h3>
@@ -34,9 +34,8 @@
         Show Project Details
     </button>
 
-    <p id="project-details" hidden>
-        I used HTML and CSS Grid to build a portfolio that adjusts to
-        different screen sizes.
+    <p class="project-details" id="project-details" hidden>
+        I used CSS Grid so the project cards stack on a phone and sit side by side on a wider screen. I used JavaScript to show and hide these details.
     </p>
 </article>
    <article class="project-card">

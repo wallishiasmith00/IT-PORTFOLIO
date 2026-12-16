@@ -37,7 +37,7 @@ h3 { margin: 0 0 var(--space-1); color: var(--purple); font-size: 1.125rem; }
 p { margin: 0 0 var(--space-2); }
 p:last-child { margin-bottom: 0; }
 a { color: var(--purple); text-underline-offset: 4px; }
-a:focus-visible { outline: 3px solid var(--purple); outline-offset: 4px; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--purple); outline-offset: 4px; }
 img { display: block; max-width: 100%; height: auto; }
 
 header {
@@ -112,6 +112,39 @@ section:last-child { margin-bottom: 0; }
     border-top: 4px solid var(--lavender);
     border-radius: 8px;
 }
+.section-link, .project-details { margin-top: var(--space-2); }
+button, input, textarea { font: inherit; }
+button, input, textarea {
+    border: 1px solid var(--slate);
+    border-radius: 6px;
+}
+button {
+    padding: var(--space-1) var(--space-2);
+    background: var(--purple);
+    color: var(--white);
+    cursor: pointer;
+}
+fieldset {
+    min-inline-size: 0;
+    margin: 0;
+    padding: var(--space-2);
+    border: 1px solid var(--slate);
+    border-radius: 8px;
+}
+label { display: block; font-weight: 600; }
+input, textarea {
+    width: 100%;
+    max-width: 36rem;
+    padding: var(--space-1);
+    color: var(--slate);
+    background: var(--white);
+}
+textarea { display: block; resize: vertical; }
+.field-error { display: block; }
+.field-error:empty { display: none; }
+.field-error { color: #991B1B; }
+[aria-invalid="true"] { border-color: #991B1B; }
+#form-status:not(:empty) { margin-top: var(--space-2); }
 .skills-list { margin: 0; padding-left: var(--space-3); }
 .skills-list li + li { margin-top: var(--space-1); }
 footer {

@@ -63,6 +63,9 @@ if (contactForm) {
         }
     });
 
+    contactForm.noValidate = true;
+    contactForm.querySelector('button[type="submit"]').disabled = false;
+
     for (const field of fields) {
         field.addEventListener("input", () => {
             status.textContent = "";
